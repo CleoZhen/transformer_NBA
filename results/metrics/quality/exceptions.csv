@@ -1,0 +1,27 @@
+season,game_date,game_id,matchup,issue
+1998,1998-03-04,0029700844,PHI vs. MIL,undefined_percentage_zero_attempts
+2013,2013-04-16,0021201214,BOS vs. IND,not_played
+2013,2013-04-16,0021201214,IND @ BOS,not_played
+2024,2024-04-09,0022301148,BOS @ MIL,undefined_percentage_zero_attempts
+2025,2024-11-02,0022400147,WAS @ MIA,no_unique_home
+2025,2024-11-02,0022400147,MIA @ WAS,no_unique_home
+2025,2024-12-14,0022401229,ATL @ MIL,no_unique_home
+2025,2024-12-14,0022401229,MIL @ ATL,no_unique_home
+2025,2024-12-14,0022401230,OKC @ HOU,no_unique_home
+2025,2024-12-14,0022401230,HOU @ OKC,no_unique_home
+2025,2025-01-23,0022400621,SAS @ IND,no_unique_home
+2025,2025-01-23,0022400621,IND @ SAS,no_unique_home
+2025,2025-01-25,0022400633,SAS @ IND,no_unique_home
+2025,2025-01-25,0022400633,IND @ SAS,no_unique_home
+2026,2025-11-01,0022500147,DAL @ DET,no_unique_home
+2026,2025-11-01,0022500147,DET @ DAL,no_unique_home
+2026,2025-12-13,0022501229,NYK @ ORL,no_unique_home
+2026,2025-12-13,0022501229,ORL @ NYK,no_unique_home
+2026,2025-12-13,0022501230,SAS @ OKC,no_unique_home
+2026,2025-12-13,0022501230,OKC @ SAS,no_unique_home
+2026,2026-01-15,0022500578,ORL @ MEM,no_unique_home
+2026,2026-01-15,0022500578,MEM @ ORL,no_unique_home
+2026,2026-01-18,0022500602,ORL @ MEM,no_unique_home
+2026,2026-01-18,0022500602,MEM @ ORL,no_unique_home
+2027,2026-11-07,0022600189,DEN @ IND,no_unique_home
+2027,2026-11-07,0022600189,IND @ DEN,no_unique_home

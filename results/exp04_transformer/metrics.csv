@@ -1,0 +1,2 @@
+model,split,n,correct,accuracy,f1,auc,log_loss
+exp04_transformer,validation,1230,808,0.656910569105691,0.7148648648648649,0.721666098408166,0.6078398704656651

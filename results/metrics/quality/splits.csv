@@ -1,0 +1,6 @@
+split,playoffs,regular-season,played_regular,home_known_regular_played
+archive,1101,16428,16428,16428
+train,1088,15429,15428,15428
+validation,82,1230,1230,1230
+test,169,2460,2460,2450
+future,0,477,477,476

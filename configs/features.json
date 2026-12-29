@@ -1,0 +1,15 @@
+{
+  "elo": {"initial":1500, "k":20, "carry":0.75, "home_bonus":0},
+  "pregame": {
+    "strength":["elo_pre","opp_elo_pre","elo_diff"],
+    "venue":["is_home","home_known"],
+    "schedule":["rest_days","opp_rest_days","rest_diff","b2b","opp_b2b","games7","opp_games7","games14","opp_games14","opener","opp_opener"]
+  },
+  "history_only": {
+    "performance":["off_rating","def_rating","margin","win"],
+    "four_factors":["efg","tov_rate","orb_rate","ft_rate","opp_efg","opp_tov_rate","opp_orb_rate","opp_ft_rate"],
+    "style":["pace","three_share","assist_ratio","stl100","blk100"]
+  },
+  "selected_history":["off_rating","def_rating","margin","efg","tov_rate","orb_rate","ft_rate","opp_efg","opp_tov_rate","opp_orb_rate","opp_ft_rate","pace","three_share","assist_ratio","opp_elo_pre","is_home"],
+  "selected_current":["elo_diff","rest_days","opp_rest_days","games7","opp_games7"]
+}
