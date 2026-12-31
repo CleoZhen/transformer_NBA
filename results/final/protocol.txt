@@ -1,0 +1,2 @@
+Frozen before held-out evaluation. Exp08 selected by five-seed validation mean log loss. Seeds 42-46. Best validation loss checkpoints. Threshold 0.5. No refit. Main comparisons 01/02/03/04/08/14B/15, controls 13A/13B/14A. Report pooled games and by season. Rolling pregame history, fixed model weights. No post-test tuning.
+Pre-score input check: team table contains ten history-only games. Retain for subsequent game history, exclude from outcomes per target_ok. No settings changed.

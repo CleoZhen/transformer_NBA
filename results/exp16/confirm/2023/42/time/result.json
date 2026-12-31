@@ -1,0 +1,1 @@
+{"stage": "confirm", "year": 2023, "seed": 42, "model": "time", "config": [20, 32, 1, "mean"], "train": 12968, "stop": 1230, "n": 1230, "epoch": 7, "params": 11458, "correct": 775, "accuracy": 0.6300813008130082, "f1": 0.698874917273329, "auc": 0.6572291707380626, "log_loss": 0.6433709617622363}

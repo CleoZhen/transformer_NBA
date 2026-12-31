@@ -1,0 +1,1 @@
+{"stage": "screen", "year": 2021, "seed": 42, "model": "long", "config": [40, 64, 2, "mean"], "train": 10829, "stop": 1059, "n": 1080, "epoch": 5, "params": 72481, "correct": 671, "accuracy": 0.6212962962962963, "f1": 0.6841698841698842, "auc": 0.6722669329730364, "log_loss": 0.6491052747197641}

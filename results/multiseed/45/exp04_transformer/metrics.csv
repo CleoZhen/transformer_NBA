@@ -1,0 +1,2 @@
+model,split,n,correct,accuracy,f1,auc,log_loss
+multiseed/45/exp04_transformer,validation,1230,812,0.6601626016260163,0.7043847241867044,0.7211306923519509,0.6096567264755496

@@ -1,0 +1,2 @@
+model,split,n,correct,accuracy,f1,auc,log_loss
+multiseed/46/exp06_multiscale,validation,1230,792,0.6439024390243903,0.7020408163265306,0.7210854092526692,0.6097301820033328

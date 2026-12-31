@@ -1,0 +1,1 @@
+{"stage": "confirm", "year": 2022, "seed": 44, "model": "base", "config": [20, 64, 2, "mean"], "train": 11888, "stop": 1080, "n": 1230, "epoch": 7, "params": 72481, "correct": 782, "accuracy": 0.6357723577235772, "f1": 0.7044854881266491, "auc": 0.6841455973611077, "log_loss": 0.6406578407977928}

@@ -1,0 +1,2 @@
+model,split,n,correct,accuracy,f1,auc,log_loss
+multiseed/45/exp07_combined,validation,1230,805,0.6544715447154471,0.7145735392881128,0.7194046071557951,0.6118386027028501
